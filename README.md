@@ -9,7 +9,7 @@ A foam RC fixed-wing plane designed to deliver packages, built as an independent
 Package delivery by road means traffic, emissions and labor. Drones can't fly the distances trucks cover, so we went with a fixed-wing plane, which is more efficient over long ranges and easy to scale into a fleet. Ours is battery powered, made of foam so a crash is a repair and not a rebuild, and built around a floor drop-shutter that releases the package, with a parachute to land it within a target radius.
 
 ## Design
-The base design was inspired by the Mighty Mini Guinea from Flite Test, and we bought the foam board for it from them. Through our iterations and requirements, the design changed heavily from that starting point.
+The base design was inspired by the Mighty Mini Guinea from Flite Test, and we bought the foam board for it from them. Through our iterations and requirements, the design changed heavily from that starting point: we hollowed out the inner body to make room for electronics, changed the foil shape (curved edges to improve durability), completely changed the motor housing and positions, revised the nose so the electronics are easier to access, deleted the landing gear to save weight, and added ballast to adjust the center of gravity.
 
 - **Airframe:** 2-motor, 4-channel fixed wing built entirely from foam and balsa, wings included, with no carbon fiber. Our capstone documentation discusses carbon fiber options, but the plane we actually built used none.
 - **Payload:** up to 5 kg through a drop shutter built into the floor, with a parachute to keep drops within about a 25 m radius.
