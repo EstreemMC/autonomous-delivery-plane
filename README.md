@@ -1,6 +1,6 @@
 # Autonomous Delivery Plane
 
-A foam RC fixed-wing plane designed to deliver packages, built as an independent project by **Eshaan Savanur** and **Prasham Yadathore**.
+A foam RC fixed-wing plane designed to deliver packages, built as an independent project by **Eshaan Savanur** and **Prasham Yadothare**.
 
 > **Independent project:** We designed and built this plane on our own, using time outside of class, and we did not follow class guidelines when building it. We documented the work alongside our progress and submitted that documentation for our **Capstone** class. The full capstone journal is available on request.
 
