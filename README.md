@@ -13,7 +13,7 @@ Package delivery by road means traffic, emissions and labor. Drones can't fly th
 - **Airframe:** 2-motor, 4-channel fixed wing built entirely from foam and balsa, wings included, with no carbon fiber. Our capstone documentation discusses carbon fiber options, but the plane we actually built used none.
 - **Payload:** up to 5 kg through a drop shutter built into the floor, with a parachute to keep drops within about a 25 m radius.
 - **Power:** 11.1V 4000 mAh LiPo, dual thrusters.
-- **Navigation:** GPS and an IMU for position and stability. We evaluated Pixhawk/ArduPilot and Arduino Q controllers in the design.
+- **Navigation:** GPS and IMU navigation are not implemented yet, but the design leaves room for them. Right now the plane flies autonomously by direct transmission: scripts running on a PC send the control commands to the ESP32 PPM transmitter. We evaluated Pixhawk/ArduPilot and Arduino Q controllers for an onboard version.
 - **Limits we designed to:** 400 ft altitude (FAA small-aircraft limit), 30 km/h wind, 3 m maximum wingspan.
 - **Modularity:** engine pods and the payload bay swap out easily to cut repair time.
 
