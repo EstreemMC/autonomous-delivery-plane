@@ -2,7 +2,29 @@
 
 A foam RC fixed-wing plane designed to deliver packages, built as an independent project by **Eshaan Savanur** and **Prasham Yadothare**.
 
-> **Independent project:** We designed and built this plane on our own, using time outside of class, and we did not follow class guidelines when building it. We documented the work alongside our progress and submitted that documentation for our **Capstone** class. The full capstone journal is available on request.
+> **Independent project:** We started this plane in the summer before 11th grade, on our own time, and we did not follow class guidelines when building it. We later decided to use it for our **Capstone** class to get industry expert review, so we documented the work alongside our progress and submitted that documentation for the class. The full capstone journal is available on request.
+
+## Photos (original design)
+
+These photos are from our original design. The video demos show the updated design.
+
+![The original plane](images/built-plane.jpg)
+*The original plane, built entirely from foam and balsa.*
+
+![CAD model, rear view](images/cad-model-rear.jpg)
+*CAD model of the original airframe (rear view).*
+
+![CAD model, front view](images/cad-model-front.jpg)
+*CAD model of the original airframe (front view).*
+
+![Motor housing](images/motor-housing.jpg)
+*Original motor housing built into the wing.*
+
+![Tail servos](images/tail-servos.jpg)
+*Tail section with servos and control rods.*
+
+![Electronics](images/electronics.jpg)
+*Battery, speed controller and wiring during assembly.*
 
 ## The idea
 
