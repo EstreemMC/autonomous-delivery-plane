@@ -10,7 +10,7 @@ Package delivery by road means traffic, emissions and labor. Drones can't fly th
 
 ## Design
 
-- **Airframe:** 2-motor, 4-channel fixed wing. The documented design uses a foam (EPO) airframe with a carbon fiber wing spar, with carbon fiber structure planned in the final design for strength at low weight.
+- **Airframe:** 2-motor, 4-channel fixed wing built entirely from foam and balsa, wings included, with no carbon fiber. Our capstone documentation discusses carbon fiber options, but the plane we actually built used none.
 - **Payload:** up to 5 kg through a drop shutter built into the floor, with a parachute to keep drops within about a 25 m radius.
 - **Power:** 11.1V 4000 mAh LiPo, dual thrusters.
 - **Navigation:** GPS and an IMU for position and stability. We evaluated Pixhawk/ArduPilot and Arduino Q controllers in the design.
