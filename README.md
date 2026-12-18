@@ -11,12 +11,6 @@ These photos are from our original design. The video demos show the updated desi
 ![The original plane](images/built-plane.jpg)
 *The original plane, built entirely from foam and balsa.*
 
-![CAD model, rear view](images/cad-model-rear.jpg)
-*CAD model of the original airframe (rear view).*
-
-![CAD model, front view](images/cad-model-front.jpg)
-*CAD model of the original airframe (front view).*
-
 ![Motor housing](images/motor-housing.jpg)
 *Original motor housing built into the wing.*
 
